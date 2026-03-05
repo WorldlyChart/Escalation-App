@@ -30,15 +30,4 @@ file with totals.
 
 The saved file will list each item and include `Total items` and `Total time (minutes)` at the end.
 
-## Packaging as an Executable
 
-You can bundle the script into a standalone Windows executable using [PyInstaller](https://www.pyinstaller.org/):
-
-```powershell
-python -m pip install pyinstaller
-python -m PyInstaller --onefile --noconsole escalation_recorder.py
-```
-
-The resulting `escalation_recorder.exe` will appear in the `dist` subdirectory. Run that directly; a Python installation is not required on machines that use the executable.
-
-Alternatively, use the provided `build_exe.bat` helper script.
